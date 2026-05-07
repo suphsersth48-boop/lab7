@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start *)",
+      "Bash(python3 -m http.server 8080 --directory /d/lab7)",
+      "Bash(curl *)",
+      "Bash(python3 -m http.server 8888 -d /d/lab7)"
+    ]
+  }
+}
